@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "trucker101",
+  "version": "1.0.0",
+  "displayName": "Trucker101",
+  "description": "Find US CDL schools that accept the public, check a school's FMCSA registry status, and study for the CDL knowledge tests.",
+  "author": { "name": "Trucker101", "url": "https://trucker101.com/" },
+  "homepage": "https://trucker101.com/developers/",
+  "repository": "https://github.com/trucker101hq/agent-kit",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://trucker101.com/privacy/",
+  "keywords": ["cdl", "truck-driving-school", "fmcsa", "practice-test", "mcp"]
+}
